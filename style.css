@@ -1,0 +1,133 @@
+/* Global Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #000000; /* Very light gray background */
+  color: #333; /* Dark text color for contrast */
+}
+
+/* Popup Container */
+#popupContainer {
+  background: linear-gradient(135deg, #000000 0%, #000000 100%); /* Light gradient for depth */
+  padding: 16px;
+  border-radius: 8px;  /* Slightly less rounded corners for a sharper look */
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1); /* Deeper shadow for better depth */
+  width: 320px;
+  max-width: 100%;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: popupFadeIn 0.4s ease-out forwards; /* Smooth fade-in effect */
+}
+
+/* Header with Close Button */
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #ff8c00; /* Soft green accent */
+  padding-bottom: 10px;
+}
+
+.popup-header h1 {
+  font-size: 18px; /* Slightly larger for better emphasis */
+  font-weight: 600; /* Bold header */
+  color: #ffffff; /* Darker color for clarity */
+  margin: 0;
+}
+
+/* Close Button */
+button#closePopup {
+  background-color: #000000;  /* Light background for the button */
+  border-radius:70%;  /* Fully rounded button */
+  padding: 8px;
+  font-size: 18px;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;  /* Smooth hover transition */
+}
+
+button#closePopup:hover {
+  background-color: #890000;  /* Light gray background on hover */
+  color: #ffffff;
+}
+
+button#closePopup svg {
+  width: 18px;
+  height: 18px;
+  stroke: #666;  /* Subtle color for the icon */
+}
+
+/* Site Information Section */
+#siteInfo p {
+  font-size: 15px;  /* Larger, more readable text */
+  color: #ffffff;  /* Slightly darker gray for better readability */
+  line-height: 1.5;
+  margin: 8px 0;  /* Space between text */
+}
+
+#siteInfo strong {
+  font-weight: 600;
+  color: #ffffff; /* Darker color for labels */
+}
+
+/* Add a subtle line separating sections */
+#siteInfo p:not(:last-child) {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+/* Hover & Animations */
+#popupContainer:hover {
+  transform: scale(1.05); /* Slightly enlarges the popup on hover */
+}
+
+/* Fade-In Animation */
+@keyframes popupFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Risk level colors */
+#score.Safe {
+  color: #28a745; /* Green for Safe */
+  font-weight: 600;
+}
+
+#score.Careful {
+  color: #ff8c00; /* Orange for Careful */
+  font-weight: 600;
+}
+
+#score.Risky {
+  color: #dc3545; /* Red for Risky */
+  font-weight: 600;
+}
+
+#score.Unknown {
+  color: #004786; /* Gray for Unknown/error */
+  font-weight: 600;
+}
+/* Risk level colors */
+.Safe {
+  color: #28a745; /* Green for Safe */
+  font-weight: 600;
+}
+
+.Careful {
+  color: #ff8c00; /* Orange for Careful */
+  font-weight: 600;
+}
+
+.Risky {
+  color: #dc3545; /* Red for Risky */
+  font-weight: 600;
+}
+
+.Unknown {
+  color: #004786; /* Gray for Unknown/error */
+  font-weight: 600;
+}

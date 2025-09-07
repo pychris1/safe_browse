@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SafeBrowse</title>
+  <script src="popup.js" defer></script>
+  <link rel="stylesheet" href="style.css">  <!-- Link to the new CSS -->
+</head>
+<body>
+  <div id="popupContainer">
+    <div class="popup-header">
+      <h1>SafeBrowse Score</h1>
+      <button id="closePopup">✖</button>
+    </div>
+    <div id="siteInfo">
+      <p><strong>URL:</strong> <span id="url">Loading...</span></p>
+      <p><strong>HTTPS:</strong> <span id="https">Loading...</span></p>
+      <p><strong>Reputation:</strong> <span id="reputation">Loading...</span></p>
+      <p><strong>Score:</strong> <span id="score">Loading...</span></p>
+    </div>
+  </div>
+</body>
+</html>
